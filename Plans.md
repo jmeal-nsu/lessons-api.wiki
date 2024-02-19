@@ -1,30 +1,31 @@
-## COLOR CODE FOR PARTICIPANTS:
-- <code style="color : name_color">Марк</code>
-- <code style="color : name_color">Марк</code>
-- <code style="color : name_color">Марк</code>
+## COLOR CODES FOR PARTICIPANTS
+- ${\color{blue}\textsf{Марк}}$
+- ${\color{gold}\textsf{Женя}}$
+- ${\color{lime}\textsf{Жора}}$
+- ${\color{red}\textsf{Лёша}}$
 
 ## API (Server)
-- BACK: Моделирование предметной области (https://github.com/jmeal-nsu/lessons-api/issues/1)
-- BACK: Создание ендпоинтов для взаимодействия с Моделью (https://github.com/jmeal-nsu/lessons-api/issues/2)
+- BACK: ${\color{blue}\textsf{Моделирование предметной области}}$ (https://github.com/jmeal-nsu/lessons-api/issues/1)
+- BACK: ${\color{blue}\textsf{Создание ендпоинтов для взаимодействия с Моделью}}$ (https://github.com/jmeal-nsu/lessons-api/issues/2)
 
-- UNIT-тестирование: бизнес логики
-- UNIT-тестирование: жизнеспособности
+- UNIT-тестирование: ${\color{lime}\textsf{бизнес логики}}$
+- UNIT-тестирование: ${\color{lime}\textsf{жизнеспособность}}$
 
-- CI/CD: Automated Testing
-- CI/CD: Automated Deploy
+- CI/CD: ${\color{red}\textsf{Automated Testing}}$
+- CI/CD: ${\color{red}\textsf{Automated Deploy}}$
 
-- DevOps: Поднять Базу для API в docker-compose
-- DevOps: Поднимать API рядом с базой
-- DevOps: Настроить DNS для локальной машины (production)
+- DevOps: ${\color{blue}\textsf{Поднять Базу для API в docker-compose}}$
+- DevOps: ${\color{blue}\textsf{Поднимать API рядом с базой}}$
+- DevOps: ${\color{red}\textsf{Настроить DNS для локальной машины (production) и github-runner}}$
 
 ## Client
-- BACK: Независимый класс для сбора запросов для ручек (RequestBuilder)
-- BACK: Независимый класс для логики самого приложения (ClientEngine)
+- BACK: ${\color{gold}\textsf{Независимый класс для сбора запросов для ручек}}$ (RequestBuilder)
+- BACK: ${\color{gold}\textsf{Независимый класс для логики самого приложения}}$ (ClientEngine)
 
-- FRONT: Command Line Interface (CLI) - View для ввода пользователя (ClIView)
+- FRONT: ${\color{gold}\textsf{Command Line Interface (CLI)}}$ - View для ввода пользователя (ClIView)
 
-- UNIT-тестирование: сбор запроса
+- UNIT-тестирование: ${\color{lime}\textsf{сбор запроса}}$
 
-- CI/CD: Automated Testing
-- CI/CD: Automated Compatibility Testing (Windows, Linux, OSX)
-- CI/CD: Automated App Build
+- CI/CD: ${\color{lime}\textsf{Automated Testing}}$
+- CI/CD: ${\color{red}\textsf{Automated Compatibility Testing (Windows, Linux, OSX)}}$
+- CI/CD: ${\color{red}\textsf{Automated App Build}}$
